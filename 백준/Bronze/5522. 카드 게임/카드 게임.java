@@ -1,13 +1,15 @@
-import java.util.Scanner;
+import java.io.*;
+import java.util.*;
+import java.math.*;
+
 public class Main {
-	public static void main(String[] args) {
-		Scanner sc = new Scanner (System.in);
-		int[] a = new int[5];
-		int sum=0;
-		for(int i=0;i<5;i++) {
-			a[i]=sc.nextInt();
-			sum+=a[i];
-		}
-		System.out.println(sum);
+	public static void main(String[] args) throws IOException{
+		BufferedReader bf = new BufferedReader(new InputStreamReader(System.in));
+		int a = 0;
+		for(int i=0;i<5;i++) a+=Integer.parseInt(bf.readLine());
+		System.out.println(a);
+		
+		
 	}
+	
 }

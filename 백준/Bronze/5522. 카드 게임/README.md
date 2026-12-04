@@ -1,18 +1,18 @@
 # [Bronze V] 카드 게임 - 5522 
 
-[문제 링크](https://www.acmicpc.net/problem/5522) 
+[문제 링크](https://acmicpc.net/problem/5522) 
 
 ### 성능 요약
 
-메모리: 17720 KB, 시간: 216 ms
+메모리: 14316 KB, 시간: 102 ms, 언어: Java 11, 점수: 100점
 
 ### 분류
 
-수학, 사칙연산
+사칙연산, 수학
 
 ### 제출 일자
 
-2026년 04월 25일 21:21:16
+2026년 12월 04일 22:52:20
 
 ### 문제 설명
 
@@ -25,10 +25,16 @@
  <p>표준 입력에서 다음과 같은 데이터를 읽어온다.</p>
 
 <ul>
-	<li>i 번째 줄(1 ≤ i ≤ 5)에는 정수 A<sub>i</sub>가 적혀있다. 이것은 i번째 게임에서의 JOI군의 점수를 나타낸다.</li>
+<li>i 번째 줄(1 ≤ i ≤ 5)에는 정수 A<sub>i</sub>가 적혀있다. 이것은 i번째 게임에서의 JOI군의 점수를 나타낸다.</li>
 </ul>
 
 ### 출력 
 
  <p>표준 출력에 JOI군의 총점을 한 줄로 출력하라.</p>
+
+### 서브태스크
+
+<div class="table-responsive"><table class="table table-bordered td-middle subtask-table" style="width: 100%;"><thead><tr><th style="width: 5%;">번호</th><th style="width: 5%;">배점</th><th style="width: 90%;">제한</th></tr></thead><tbody><tr data-subtask-id="1"><td>1</td><td>20</td><td class="subtask-body"><p>0 ≤ A<sub>i</sub> ≤ 10.</p>
+</td></tr><tr data-subtask-id="2"><td>2</td><td>80</td><td class="subtask-body"><p>추가적인 제약 조건이 없다.</p>
+</td></tr></tbody></table></div>
 
