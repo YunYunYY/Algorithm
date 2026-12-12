@@ -1,10 +1,10 @@
 # [Bronze V] 연세대학교 - 15680 
 
-[문제 링크](https://www.acmicpc.net/problem/15680) 
+[문제 링크](https://acmicpc.net/problem/15680) 
 
 ### 성능 요약
 
-메모리: 18300 KB, 시간: 212 ms
+메모리: 14168 KB, 시간: 92 ms, 언어: Java 11
 
 ### 분류
 
@@ -12,11 +12,11 @@
 
 ### 제출 일자
 
-2026년 04월 25일 21:21:16
+2026년 12월 12일 11:37:49
 
 ### 문제 설명
 
-<p style="text-align: center;"><img alt="" src="" style="width: 449px; height: 134px;"></p>
+<p style="text-align: center;"><img alt="" src="https://onlinejudgeimages.s3-ap-northeast-1.amazonaws.com/problem/15680/1.png" style="width: 449px; height: 134px;"></p>
 
 <p>연세대학교의 영문명은 YONSEI, 슬로건은 Leading the Way to the Future이다.</p>
 
@@ -29,8 +29,8 @@
 ### 출력 
 
  <ul>
-	<li>N = 0일 경우: 연세대학교의 영문명을 출력한다.</li>
-	<li>N = 1일 경우: 연세대학교의 슬로건을 출력한다.</li>
+<li>N = 0일 경우: 연세대학교의 영문명을 출력한다.</li>
+<li>N = 1일 경우: 연세대학교의 슬로건을 출력한다.</li>
 </ul>
 
 <p>대소문자 구별에 주의하도록 하자.</p>
