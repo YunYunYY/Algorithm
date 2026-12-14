@@ -1,15 +1,15 @@
-import java.util.Scanner;
-import java.math.BigInteger;
+import java.io.*;
+import java.util.*;
+
 
 public class Main {
-	
-	public static void main(String[] args) {
-		Scanner sc = new Scanner (System.in);
-		BigInteger a = sc.nextBigInteger();
-		BigInteger b = sc.nextBigInteger();
-		if(a.compareTo(b)==0)
-			System.out.println(1);
-		else
-			System.out.println(0);
+	public static void main(String[] args) throws IOException{
+		BufferedReader bf = new BufferedReader(new InputStreamReader(System.in));
+		StringTokenizer st = new StringTokenizer(bf.readLine());
+        if(st.nextToken().equals(st.nextToken()))
+        System.out.println(1);
+        else System.out.println(0);
+		
 	}
+	
 }
