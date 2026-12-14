@@ -1,10 +1,16 @@
-import java.util.Scanner;
-import java.math.BigInteger;
+import java.io.*;
+import java.util.*;
+import java.math.*;
+
 public class Main {
-	public static void main(String[] args) {
-		Scanner sc = new Scanner (System.in);
-		BigInteger a = sc.nextBigInteger();
-		BigInteger b = sc.nextBigInteger();
-		System.out.println(a.add(b));
+	public static void main(String[] args) throws IOException{
+		BufferedReader bf = new BufferedReader(new InputStreamReader(System.in));
+		StringTokenizer st = new StringTokenizer(bf.readLine());
+        BigInteger a = new BigInteger(st.nextToken());
+        BigInteger b = new BigInteger(st.nextToken());
+        System.out.println(a.add(b));
+
+		
 	}
+	
 }
