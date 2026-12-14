@@ -1,10 +1,10 @@
 # [Bronze V] NFC West vs North - 10170 
 
-[문제 링크](https://www.acmicpc.net/problem/10170) 
+[문제 링크](https://acmicpc.net/problem/10170) 
 
 ### 성능 요약
 
-메모리: 14124 KB, 시간: 124 ms
+메모리: 14052 KB, 시간: 99 ms, 언어: Java 11
 
 ### 분류
 
@@ -12,7 +12,7 @@
 
 ### 제출 일자
 
-2026년 04월 25일 21:21:16
+2026년 12월 14일 21:20:50
 
 ### 문제 설명
 
